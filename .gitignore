@@ -1,0 +1,18 @@
+# Standard Web & VS Code ignore
+.vscode/
+*.log
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+
+# Portfolio specific
+*.pdf
+# Keep the actual resume if you want it tracked, but usually PDFs are better served via links or in an assets folder.
+# We'll keep the resume for now as it's part of the project.
+!Karthick_Raja_Yuvaraj_Resume.pdf
